@@ -1,0 +1,313 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body{
+    min-height:100vh;
+    color:white;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)
+    ),
+    url("../image/dfp1.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    cursor:url('../image/cursor.cur'),auto;
+
+}
+
+/* HEADER */
+header{
+    width:100%;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(25, 25, 112);
+}
+
+/* WEBSITE TITLE */
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#ffffff;
+}
+
+/* NAVIGATION */
+nav a{
+    text-decoration:none;
+    color:#f8d7ff;
+    margin-left:25px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#BA55D3;
+    border-bottom:2px solid white;
+    padding-bottom:5px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.image-row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    margin:30px 0;
+}
+
+.image-caption{
+    text-align:center;
+    color:#f8d7ff;
+    margin-bottom:20px;
+    font-style:italic;
+}
+
+.side-image{
+    width:220px;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:4px solid #f8d7ff;
+
+    transition:0.4s;
+}
+
+.side-image:hover{
+    transform:scale(1.05);
+}
+
+.center-logo{
+    width:250px;
+    height:250px;
+
+    object-fit:contain;
+
+    background:white;
+
+    border-radius:50%;
+
+    padding:10px;
+
+    transition:0.4s;
+}
+
+.center-logo:hover{
+    transform:rotate(5deg);
+
+}
+
+
+/* TEXT */
+.main-content h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.main-content p{
+    font-size:18px;
+    line-height:1.8;
+    padding:10px 20px;
+    border-radius:10px;
+    color:#FFF8DC;
+}
+
+.band-video{
+    width:100%;
+    max-width:700px;
+
+    border-radius:20px;
+
+    margin:20px auto 30px;
+
+    display:block;
+
+    border:4px solid #f8d7ff;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+   
+    transition:0.4s;
+
+}
+
+
+.band-video:hover{
+    transform:scale(1.02);
+}
+
+.experience-container{
+     display:grid;
+     gap:25px;
+
+}
+
+.exp-card{
+   background:rgba(255,255,255,0.15);
+   backdrop-filter:blur(8px);
+
+   padding:25px;
+
+   border-radius:20px;
+
+   box-shadow:0 5px 20px rgba(0,0,0,0.3);
+
+   text-align:left;
+
+
+}
+
+.exp-card h2{
+    color:#F5F5DC;
+    margin-bottom:15px;
+
+}
+
+.exp-card p,
+.exp-card li{
+    color:white;
+    line-height:1.8;
+
+}
+
+.exp-card ul,
+.exp-card ol{
+    padding-left:25px;
+
+}
+
+.exp-card{
+    transition:0.4s;
+}
+
+.exp-card:hover{
+    transform:translateY(-5px);
+
+}
+
+
+blockquote{
+    border-left:4px solid #f8d7ff;
+    padding-left:15px;
+    font-style:italic;
+    line-height:1.8;
+
+}
+
+.social-section{
+    margin-top:30px;
+    text-align:center;
+}
+
+.social-section h2{
+    color:#F5DEB3;
+    margin-bottom:10px;
+}
+
+.social-links{
+    margin-top:15px;
+}
+
+.social-links a{
+    color:#00BFFF;
+    text-decoration:none;
+    font-size:18px;
+    margin-right:20px;
+}
+
+.social-links a:hover{
+    color:purple;
+    text-decoration:underline;
+}
+
+.video-title{
+    color:#87CEFA;
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.video-title:hover{
+    color:white;
+}
+
+.title-line{
+    width:250px;
+    margin:15px auto 30px;
+    border:2px solid #f8d7ff;
+    border-radius:10px;
+}
+
+.intro-text{
+    color:#f8d7ff;
+    font-size:20px;
+    font-style:italic;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+    .band-video{
+        width:100%;
+        max-width:100%;
+
+    }
+
+    .main-content h1{
+        font-size:35px;
+    }
+
+    .exp-card{
+        padding:20px;
+    }
+
+    .image-row{
+        flex-direction:column;
+    }
+
+    .side-image,
+    .center-logo{
+        width:80%;
+        max-width:250px;
+        height:auto;
+    }
+}
+
+nav a,
+.side-image,
+.center-logo,
+.band-video,
+.social-links a{
+    cursor:url('../image/pointer.cur'),auto;
+}
+
+
+/* DISCLAIMER */
+footer{
+    width:100%;
+    background:rgba(0,0,0,0.5);
+    text-align:center;
+    padding:12px;
+    font-size:14px;
+    margin-top:30px;
+
+}

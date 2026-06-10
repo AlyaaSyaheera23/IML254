@@ -1,0 +1,373 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* BODY */
+
+body{
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+
+    cursor:url('../image/cursor.cur'),auto;
+}
+
+.value{
+    color:#d8a6ff;
+    font-weight:600;
+}
+
+/* BLURRED BACKGROUND */
+.blur-background{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background-image:url('../image/familybg.jpeg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    filter:blur(5px);
+
+    z-index:-2;
+}
+
+/* DARK OVERLAY */
+.blur-background::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.4);
+}
+
+/* CENTER CONTENT */
+.bg-text{
+    position:relative;
+    z-index:2;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    min-height:60vh;
+    
+}
+/* FAMILY COVER IMAGE */
+.family-cover{
+    width:70%;
+    max-width:800px;
+    height:340px;
+    object-fit:cover;
+    border-radius:25px;
+    border:5px solid white;
+    cursor:pointer;
+    transition:0.4s;
+    margin-bottom:20px;
+   
+}
+
+.family-cover:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 30px rgba(255,255,255,0.8);
+}
+
+/* MODAL BACKGROUND */
+.modal{
+    display:none;
+    position:fixed;
+    z-index:999;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    overflow:auto;
+    background:rgba(0,0,0,0.8);
+    padding-top:50px;
+}
+
+/* MODAL CONTENT */
+.modal-content{
+    background:rgba(255,255,255,0.1);
+    margin:auto;
+    padding:30px;
+    width:90%;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+
+    animation:popup 0.4s ease;
+}
+
+#infoTitle{
+    text-align:center;
+    margin-bottom:20px;
+    color:#ffd6ff;
+}
+
+#infoText{
+    line-height:2;
+    font-size:18px;
+}
+
+#infoText ul{
+    text-align:left;
+    padding-left:30px;
+}
+
+#infoText li{
+    margin-bottom:10px;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(0.8);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+
+/* CLOSE BUTTON */
+.close{
+    color:white;
+    float:right;
+    font-size:40px;
+    cursor:pointer;
+}
+
+.close:hover{
+    color:#ffb3ff;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgb(25, 25, 112);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* NAVIGATION */
+
+nav a{
+    text-decoration:none;
+    color:#f8d7ff;
+    margin-left:25px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#BA55D3;
+    border-bottom:2px solid white;
+    padding-bottom:5px;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px;
+}
+
+/* TITLE */
+
+.container h1{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.family-text{
+    text-align:center;
+    font-size:22px;
+    margin-bottom:50px;
+    line-height:1.8;
+}
+
+/* FAMILY CARDS */
+
+.family-members{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    margin-top:30px;
+}
+
+@media(max-width:900px){
+
+.family-members{
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.family-members{
+    grid-template-columns:1fr;
+
+}
+
+}
+
+/* CARD */
+
+.card{
+    background:rgba(255,255,255,0.12);
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    padding:20px;
+    transition:0.4s;
+    backdrop-filter:blur(5px);
+    cursor:pointer;
+
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+
+/* IMAGES */
+
+.card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    margin-bottom:15px;
+}
+
+.card.me{
+    border:3px solid #ffb3ff;
+    box-shadow:0 0 20px rgba(255,179,255,0.7);
+}
+
+/* TEXT */
+
+.card h2{
+    margin-bottom:10px;
+    color:#ffd6ff;
+}
+
+.card p{
+    line-height:1.7;
+    font-size:16px;
+}
+
+.gallery-title{
+    text-align:center;
+    font-size:50px;
+    margin-top:40px;
+    margin-bottom:30px;
+    color:white;
+}
+
+.gallery{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.gallery-item{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+
+    cursor:pointer;
+}
+
+.gallery-item img{
+    width:100%;
+    height:190px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.15);
+}
+
+.overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+
+    width:100%;
+    padding:15px;
+
+    background:rgba(0,0,0,0.6);
+
+    text-align:center;
+    font-size:18px;
+
+    transform:translateY(100%);
+    transition:0.4s;
+}
+
+.gallery-item:hover .overlay{
+    transform:translateY(0);
+}
+
+/* FAMILY MOTTO */
+
+.motto{
+    margin-top:60px;
+    text-align:center;
+    font-size:28px;
+    font-style:italic;
+}
+
+nav a,
+.family-cover,
+.card,
+.gallery-item,
+.close{
+    cursor:url('../image/pointer.cur'),auto;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:50px;
+    width:100%;
+    background:rgba(0,0,0,0.5);
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="keywords" content="family members, personal website">
+<meta name="description" content="Family Members Page">
+<meta name="author" content="Alyaa Syaheera">
+
+<title>Family Members</title>
+
+<link rel="stylesheet"href="css/family.css">
+
+</head>
+
+<body>
+
+<!-- BLURRED BACKGROUND -->
+<div class="blur-background"></div>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+    Alyaa's Website
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="aboutme.html">About Me</a>
+    <a href="family.html">Family Members</a>
+    <a href="education.html">Education</a>
+    <a href="experience.html">Experience</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<div class="bg-text">
+
+<img src="image/familybg.jpeg"
+     alt="family"
+     class="family-cover"
+     onclick="openModal()">
+
+<h1>My Lovely Family</h1>
+
+<p>Click the image to see my family members</p>
+
+</div>
+
+<!-- MODAL -->
+<div id="familyModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal()">&times;</span>
+
+<h1>My Family Members</h1>
+
+<div class="family-members">
+
+<!-- FATHER -->
+<div class="card" onclick="showInfo('father')">
+<img src="image/father.jpeg">
+    <h2>My Father</h2>
+    <p>Click for details</p>
+
+</div>
+
+<!-- MOTHER -->
+<div class="card" onclick="showInfo('mother')">
+<img src="image/mother.jpeg">
+    <h2>My Mother</h2>
+    <p>Click for details</p>
+
+</div>
+
+<!-- SIBLING -->
+<div class="card" onclick="showInfo('brother1')">
+<img src="image/brother1.jpeg">
+    <h2>Brother 1</h2>
+    <p>Click for details</p>
+
+</div>
+
+<div class="card" onclick="showInfo('brother2')">
+    <img src="image/brother2.jpeg">
+    <h2>Brother 2</h2>
+    <p>Click for details</p>
+
+</div>
+
+<div class="card" onclick="showInfo('brother3')">
+    <img src="image/brother3.jpeg">
+    <h2>Brother 3</h2>
+    <p>Click for details</p>
+
+</div>
+
+<div class="card" onclick="showInfo('brother4')">
+    <img src="image/brother4.jpeg">
+    <h2>Brother 4</h2>
+    <p>Click for details</p>
+
+</div>
+
+<div class="card me" onclick="showInfo('me')">
+<img src="image/aboutme.jpeg">
+    <h2>Me</h2>
+    <p>Click for details</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CONTENT -->
+
+<div class="container">
+
+<h1>My Family</h1>
+
+<div class="family-text">
+
+<p>
+My family is the most important part of my life. They always support me, encourage me, and stay beside me during happy and difficult moments. I am grateful to have such a loving family.
+</p>
+
+</div>
+
+</div>
+
+<h1 class="gallery-title">Family Memories</h1>
+
+<div class="gallery">
+
+    <div class="gallery-item">
+        <img src="image/family1.jpeg" alt="Family Memory">
+        <div class="overlay">
+            Hari Raya Celebration
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/family2.jpeg" alt="Family Memory">
+        <div class="overlay">
+            Special Family Moment
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/family3.jpeg" alt="Family Memory">
+        <div class="overlay">
+            Family Vacation
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/family4.jpeg" alt="Family Memory">
+        <div class="overlay">
+            Cherished Moment
+        </div>
+    </div>
+
+</div>
+
+<!-- FAMILY MOTTO -->
+
+<div class="motto">
+
+<p>
+"Family is where life begins and love never ends."
+</p>
+
+</div>
+
+<div id="infoBox" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeInfo()">×</span>
+
+<h2 id="infoTitle"></h2>
+
+<p id="infoText"></p>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+Copyright © 2026 LYAA Website 
+
+</footer>
+
+<script>
+
+function openModal(){
+    document.getElementById("familyModal").style.display = "block";
+}
+
+function closeModal(){
+    document.getElementById("familyModal").style.display = "none";
+}
+
+function showInfo(person){
+
+let title = "";
+let text = "";
+
+if(person=="father"){
+    title="My Father";
+    text=`
+    <ul type="square">
+        <li>Full Name:<span class="value"> Abdul Rahman Bin Mohd Nor</span></li>
+        <li>Age:<span class="value"> 63 years old</span></li>
+        <li>Occupation:<span class="value"> Retired Soldier</span></li>
+        <li>Hobbies:<span class="value"> Gardening</span></li>
+        <li>Favourite food:<span class="value"> Village-style Fried Rice</span></li>
+        <li>Fun Fact:<span class="value"> He is a loving father and devoted husband who works
+            hard to provide the best for his family. His dedication, strength, 
+            and support have always been an inspiration to us.</span></li>
+    </ul>
+    `;
+
+}
+    
+else if(person=="mother"){
+    title="My Mother";
+    text=`
+    
+    <ul>
+        <li>Full Name:<span class="value"> Norisah Binti Abdul Manaf</span></li>
+        <li>Age:<span class="value"> 54 years old</span></li>
+        <li>Occupation:<span class="value"> Housewife</span></li>
+        <li>Hobbies:<span class="value"> Cooking and Shopping</span></li>
+        <li>Favourite food:<span class="value"> Noodle Soup</span></li>
+        <li>Fun Fact:<span class="value"> Loves taking care of her family and making everyone feel comfortable.</span></li>
+    </ul>
+    `;
+
+}
+
+
+else if(person=="brother1"){
+    title="Brother 1";
+    text=`
+    <ul>
+        <li>Full Name:<span class="value"> Muhammad NorSaiful Razial Bin Abdul Rahman</span></li>
+        <li>Age:<span class="value"> 34 years old</span></li>
+        <li>Occupation:<span class="value"> Soldier</span></li>
+        <li>Status:<span class="value"> Married</span></li>
+        <li>Hobbies:<span class="value"> Gardening</span></li>
+        <li>Fun Fact:<span class="value"> Proud father of two sons and one daughter.</span></li>
+    </ul>
+    `;
+
+}
+
+else if(person=="brother2"){
+    title="Brother 2";
+    text=`
+    <ul>
+        <li>Full Name:<span class="value"> Muhammad NorIkmal Syafiq Bin Abdul Rahman</span></li>
+        <li>Age:<span class="value"> 30 years old</span></li>
+        <li>Occupation:<span class="value"> Soldier</span></li>
+        <li>Status:<span class="value"> Married</span></li>
+        <li>Hobbies:<span class="value"> Gardening and Cooking</span></li>
+        <li>Fun Fact:<span class="value"> Enjoys spending his holidays working in the garden.</span></li>
+    </ul>
+    `;
+
+}
+
+else if(person=="brother3"){
+    title="Brother 3";
+    text=`
+    <ul>
+        <li>Full Name:<span class="value"> Muhammad NorHaiqal Bin Abdul Rahman</span></li>
+        <li>Age:<span class="value"> 26 years old</span></li>
+        <li>Occupation:<span class="value"> Police</span></li>
+        <li>Status:<span class="value"> Married</span></li>
+        <li>Hobbies:<span class="value"> Playing Mobile Games</span></li>
+        <li>Fun Fact:<span class="value"> Always willing to lend a hand and help family members whenever needed.</span></li>
+    </ul>
+    `;
+
+}
+
+else if(person=="brother4"){
+    title="Brother 4";
+    text=`
+    <ul>
+        <li>Full Name:<span class="value"> Muhammad NorHaqimi Bin Abdul Rahman</span></li>
+        <li>Age:<span class="value"> 21 years old</span></li>
+        <li>Occupation:<span class="value"> Pipeline oil & gas</span></li>
+        <li>Hobbies:<span class="value"> Fishing and Cattle Breeding</span></li>
+        <li>Favourite Food:<span class="value"> Spicy Red Prawns</span></li>
+        <li>Fun Fact:<span class="value"> Fishing is one of his favorite leisure activities.</span></li>
+    </ul>
+    `;
+
+}
+
+else if(person=="me"){
+    title="About Me";
+    text=`
+    <ul>
+        <li>Full Name:<span class="value"> Nur Alyaa Syaheera Binti Abdul Rahman</span></li>
+        <li>Age:<span class="value"> 20 years old</span></li>
+        <li>Course:<span class="value"> Diploma in Library Informatics</span></li>
+        <li>Hobbies:<span class="value"> Reading Books and cooking</span></li>
+        <li>Favourite song:<span class="value"> RedRed by Cortis</span></li>
+        <li>Fun Fact:<span class="value"> I love spending time with my family and friends</span></li>
+    </ul>
+    `;
+
+
+}
+
+document.getElementById("infoTitle").innerHTML = title;
+document.getElementById("infoText").innerHTML = text;
+
+document.getElementById("infoBox").style.display = "block";
+}
+
+function closeInfo(){
+    document.getElementById("infoBox").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

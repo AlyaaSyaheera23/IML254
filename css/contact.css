@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body{
+    min-height:100vh;
+    color:white;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)
+    ),
+    url("../image/contactbg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    cursor:url('../image/cursor.cur'),auto;
+
+}
+
+/* HEADER */
+header{
+    width:100%;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(25, 25, 112);
+}
+
+/* WEBSITE TITLE */
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#ffffff;
+}
+
+/* NAVIGATION */
+nav a{
+    text-decoration:none;
+    color:#f8d7ff;
+    margin-left:25px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#BA55D3;
+    border-bottom:2px solid white;
+    padding-bottom:5px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+
+    padding:40px 20px;
+}
+
+/* TEXT */
+.main-content h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.intro-text{
+    font-size:22px;
+    background:rgba(0,0,0,0.4);
+    padding:10px 20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.intro-text{
+    margin-bottom:20px;
+}
+
+.contact-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(8px);
+
+    padding:20px;
+    margin:15px;
+
+    width:80%;
+    max-width:500px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.contact-card h2{
+    color:#f8d7ff;
+    margin-bottom:10px;
+}
+
+.contact-card a{
+    color:#f8d7ff;
+    text-decoration:none;
+}
+
+.contact-card a:hover{
+    color:white;
+}
+
+.contact-card ul{
+    list-style:none;
+}
+
+.contact-card{
+    transition:0.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+}
+
+nav a,
+.contact-card,
+.contact-card a{
+    cursor:url('../image/pointer.cur'),auto;
+}
+
+/* DISCLAIMER */
+footer{
+    width:100%;
+    background:rgba(0,0,0,0.5);
+    text-align:center;
+    padding:12px;
+    font-size:14px;
+}
